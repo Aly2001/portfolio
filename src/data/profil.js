@@ -40,7 +40,7 @@ export const recherche = {
 }
 
 // Formations suivies en dehors du master (assistant seulement).
-export const formations = ['Formation Power BI, Santander Open Academy (terminée, 2026)']
+export const formations = ['Formation Power BI, Santander Open Academy : 8 heures, 2 modules, terminée le 12 novembre 2026, avec certificat de réussite']
 
 // Centres d'intérêt (assistant seulement).
 export const interets = ["Vulgarisation de l'IA : vidéos TikTok et chaîne YouTube « Après l'Humain »"]
