@@ -42,12 +42,12 @@
   {
     "id": "formations-complementaires",
     "source": {
-      "libelle": "Parcours",
-      "sous": "Parcours",
-      "ancre": "#parcours"
+      "libelle": "Certificats",
+      "sous": "Certificats",
+      "ancre": "#certificats"
     },
-    "texte": "Certifications, certificats et formations complémentaires d'Aly Keita : Formation Power BI, Santander Open Academy : 8 heures, 2 modules, terminée le 12 novembre 2026, avec certificat de réussite. Il s'agit de formations suivies en dehors de son master.",
-    "empreinte": "d23930b7b210efe4"
+    "texte": "Certifications, certificats et formations complémentaires d'Aly Keita (suivis en dehors de son master) : certificat Power BI de Santander Open Academy (8 heures, 2 modules, obtenu le 12 novembre 2026), consultable et téléchargeable à l'adresse https://alykeita.com/certificats/power-bi-santander-open-academy.pdf.",
+    "empreinte": "fc3be5abe94920d3"
   },
   {
     "id": "assistant",

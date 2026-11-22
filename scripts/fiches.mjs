@@ -6,7 +6,7 @@
 // ─────────────────────────────────────────────────────────────
 import { writeFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
-import { profil, projets, parcours, langues, competences, ETATS, lieu, quaiNord, recherche, formations, interets, assistant, methode } from '../src/data/profil.js'
+import { profil, projets, parcours, langues, competences, ETATS, lieu, quaiNord, recherche, certificats, interets, assistant, methode } from '../src/data/profil.js'
 
 const fiches = []
 const ajouter = (id, source, texte) => {
@@ -43,9 +43,10 @@ ajouter('atouts', { libelle: 'Présentation', sous: 'Accueil', ancre: '#accueil'
 
 // Un recruteur dit « certificats », « certifications » ou « formations » : la fiche
 // emploie ces trois mots, pour être retrouvée quelle que soit la formulation.
-ajouter('formations-complementaires', { libelle: 'Parcours', sous: 'Parcours', ancre: '#parcours' },
-  `Certifications, certificats et formations complémentaires d'${profil.nom} : ${formations.join(' ; ')}. ` +
-  'Il s\'agit de formations suivies en dehors de son master.')
+ajouter('formations-complementaires', { libelle: 'Certificats', sous: 'Certificats', ancre: '#certificats' },
+  `Certifications, certificats et formations complémentaires d'${profil.nom} (suivis en dehors de son master) : ` +
+  certificats.map((c) => `certificat ${c.titre} de ${c.organisme} (${c.details.replace(' · ', ', ')}, obtenu le ${c.dateComplete}), ` +
+    `consultable et téléchargeable à l'adresse ${profil.site}${c.fichier}`).join(' ; ') + '.')
 
 // L'assistant lui-même : « Comment es-tu conçu ? », « Es-tu une IA ? », « Sur quoi te bases-tu ? ».
 ajouter('assistant', { libelle: 'Assistant IA', sous: 'Accueil', ancre: '#accueil' },

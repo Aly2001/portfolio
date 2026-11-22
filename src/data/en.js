@@ -95,6 +95,10 @@ export const parcoursEn = {
 
 export const languesEn = ['French: fluent (C2)', 'English: upper-intermediate (B2)', 'Bambara (native language)']
 
+export const certificatsEn = {
+  'power-bi': { details: '8 hours · 2 modules', date: 'November 2026' },
+}
+
 export const competencesEn = {
   data: 'Data & machine learning',
   analyse: 'Analytics & BI',

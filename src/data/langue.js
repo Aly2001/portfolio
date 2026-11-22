@@ -5,7 +5,7 @@
 // Les composants lisent leur contenu ICI (jamais directement dans profil.js).
 // ─────────────────────────────────────────────────────────────
 import * as fr from './profil.js'
-import { profilEn, ETATS_EN, OUTILS_EN, projetsEn, PAYS_EN, parcoursEn, languesEn, competencesEn } from './en.js'
+import { profilEn, ETATS_EN, OUTILS_EN, projetsEn, PAYS_EN, parcoursEn, languesEn, competencesEn, certificatsEn } from './en.js'
 
 export const LANGUE =
   typeof window !== 'undefined' && /^\/en(\/|$)/.test(window.location.pathname) ? 'en' : 'fr'
@@ -32,6 +32,8 @@ export const parcours = EN ? fr.parcours.map((e) => ({ ...e, ...parcoursEn[e.id]
 export const competences = fr.competences.map((c) =>
   EN ? { ...c, domaine: competencesEn[c.id] ?? c.domaine, outils: outils(c.outils) } : c)
 
+export const certificats = fr.certificats.map((c) => (EN ? { ...c, ...certificatsEn[c.id] } : c))
+
 export const lieu = fr.lieu
 
 // Les sources renvoyées par l'assistant sont écrites en français (elles viennent des fiches) :
@@ -39,7 +41,7 @@ export const lieu = fr.lieu
 const SOURCES_EN = {
   Accueil: 'Home', Présentation: 'About', 'Assistant IA': 'AI assistant',
   Contact: 'Contact', 'Me contacter': 'Contact me', Projet: 'Project',
-  Compétences: 'Skills', Parcours: 'Background', Langues: 'Languages',
+  Compétences: 'Skills', Parcours: 'Background', Langues: 'Languages', Certificats: 'Certificates',
   ...Object.fromEntries(fr.projets.map((p) => [p.titre, projetsEn[p.id]?.titre ?? p.titre])),
   ...Object.fromEntries(fr.parcours.map((e) => [e.titre, parcoursEn[e.id]?.titre ?? e.titre])),
   ...Object.fromEntries(fr.competences.map((c) => [c.domaine, competencesEn[c.id] ?? c.domaine])),
@@ -63,6 +65,8 @@ const TEXTES = {
     voirSite: 'Voir le site', leCode: 'Le code', voirCode: 'Voir le code', codeBientot: 'Code bientôt publié',
     competencesTitre: 'Compétences', competencesPhrase: "Les outils que j'utilise, rangés par domaine.",
     parcoursTitre: 'Parcours', parcoursPhrase: 'Du Mali à la France, en passant par le Maroc.', enCours: 'En cours',
+    certificatsTitre: 'Certificats', certificatsPhrase: 'Mes formations complémentaires, certificats à l\'appui.',
+    voirCertificat: 'Voir le certificat', apercuCertificat: (t) => `Aperçu du certificat ${t}`,
     contactTitre: 'Travaillons ensemble.',
     contactPhrase: 'Un stage, un projet data ou une simple question : écrivez-moi, je réponds vite.',
     assistant: {
@@ -99,6 +103,8 @@ const TEXTES = {
     voirSite: 'Visit the site', leCode: 'Source code', voirCode: 'View the code', codeBientot: 'Code coming soon',
     competencesTitre: 'Skills', competencesPhrase: 'The tools I use, grouped by field.',
     parcoursTitre: 'Background', parcoursPhrase: 'From Mali to France, by way of Morocco.', enCours: 'Current',
+    certificatsTitre: 'Certificates', certificatsPhrase: 'Additional training, with the certificates to show for it.',
+    voirCertificat: 'View the certificate', apercuCertificat: (t) => `Preview of the ${t} certificate`,
     contactTitre: "Let's work together.",
     contactPhrase: 'An internship, a data project or just a question: write to me, I reply quickly.',
     assistant: {

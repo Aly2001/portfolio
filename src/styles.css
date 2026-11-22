@@ -396,3 +396,13 @@ body.assistant-ouvert { overflow: hidden; }
   .langues-choix--menu { display: none; }
   .entete .langues-choix a { padding: 7px 12px; }   /* plus facile à toucher du doigt */
 }
+
+/* ── Certificats (maquette B : cartes avec aperçu) ── */
+.certificats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 360px)); gap: 20px; }
+.certificat { border: 1px solid var(--filet); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.certificat__apercu img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-bottom: 1px solid var(--filet); }
+.certificat__corps { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.certificat__corps h3 { font-family: var(--police-titre); font-weight: 700; font-size: 20px; }
+.certificat__corps p { color: var(--texte-doux); font-size: 15px; }
+.certificat__corps .lien-souligne { margin-top: 10px; align-self: flex-start; }
+@media (max-width: 720px) { .certificats { grid-template-columns: 1fr; } }

@@ -39,8 +39,21 @@ export const recherche = {
     "Il est très motivé par un stage où il pourra appliquer l'analyse de données et le machine learning à des problèmes concrets d'entreprise.",
 }
 
-// Formations suivies en dehors du master (assistant seulement).
-export const formations = ['Formation Power BI, Santander Open Academy : 8 heures, 2 modules, terminée le 12 novembre 2026, avec certificat de réussite']
+// Certificats : affichés dans la section « Certificats » ET connus de l'assistant.
+// Pour en ajouter un : mettre le PDF (et une image d'aperçu) dans public/certificats/,
+// puis ajouter une ligne ici (et sa traduction dans en.js).
+export const certificats = [
+  {
+    id: 'power-bi',
+    titre: 'Power BI',
+    organisme: 'Santander Open Academy',
+    details: '8 heures · 2 modules',
+    date: 'novembre 2026',
+    dateComplete: '12 novembre 2026',
+    fichier: '/certificats/power-bi-santander-open-academy.pdf',
+    apercu: { image: '/certificats/power-bi.webp', largeur: 959, hauteur: 600 },
+  },
+]
 
 // Centres d'intérêt (assistant seulement).
 export const interets = ["Vulgarisation de l'IA : vidéos TikTok et chaîne YouTube « Après l'Humain »"]
