@@ -36,12 +36,11 @@ export const projetsEn = {
     chaineActive: 'Model',
     alt: 'Map of regional train delays in Quai Nord',
   },
-  iot: {
+    iot: {
     titre: 'IoT predictive maintenance',
-    contexte: 'EILCO · 2026 – 2027',
-    texte: "An ESP32 sensor listens to a machine's vibrations; a model will detect faults, with real-time monitoring.",
-    schema: [['Sensor', 'vibrations'], ['ESP32', 'measures'], ['Model', 'detects'], ['Firebase', 'monitoring']],
-    alt: 'Diagram: sensor, ESP32, model, Firebase monitoring',
+    contexte: 'EILCO · Pair project · 2026',
+    texte: "An ESP32 sensor listens to a machine's vibrations; when an abnormal shock is detected, an alert is sent on Telegram. My part: the real-time dashboard and the Telegram alert bot.",
+    alt: 'Real-time dashboard of the machine vibrations',
   },
   'agent-rag': {
     titre: 'LLM + RAG agent for a hotel',
